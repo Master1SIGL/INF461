@@ -1,10 +1,10 @@
 package CreationalPatterns.Builder.modifie;
 
-
 public class MonteurPizzaReine extends MonteurPizza {
 
+
     public void monterPate() {
-        pizza.setPate("croisée");
+        pizza.setPate("croisee");
     }
 
     public void monterSauce() {

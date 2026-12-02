@@ -1,15 +1,17 @@
 package CreationalPatterns.Builder.modifie;
 
 public class MonteurPizzaPiquante extends MonteurPizza {
+    
+
 
     public void monterPate() {
-        pizza.setPate(pate:"feuilletée");
+        pizza.setPate("feuilletée");
     }
-    public void monterSauce(){
-        pizza.setSauce(sauce:"piquante");
+    public void monterSauce() {
+        pizza.setSauce("piquante");
     }
     public void monterGarniture() {
-        pizza.setGarniture(garniture:"pepperoni+salami");
+        pizza.setGarniture("pepperoni+salami");
     }
     
 }

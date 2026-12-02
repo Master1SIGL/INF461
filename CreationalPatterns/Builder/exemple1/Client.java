@@ -9,12 +9,11 @@ public class Client {
 
         //construire pizza reine
         System.out.println("........Pizza Reine Fabriquée......");
-        System.out.println(directeur.construirePizzaReine());
+        System.out.println(directeur.construirePizzareine());
 
-        //construire une autre pizza reine
-        System.out.println("........Pizza Reine Fabriquée......");
-        System.out.println(directeur.construirePizzaReine());
-        
+        //construire pizza piquante
+        System.out.println("........Pizza Piquante Fabriquée......");
+        System.out.println(directeur.construirePizzaPiquante());
     }
 
     

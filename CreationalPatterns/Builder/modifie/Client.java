@@ -6,16 +6,16 @@ public class Client {
 
         Directeur directeur=new Directeur();
 
-        //construire pizza reine
-        System.out.println("........Pizza Reine Fabriquée......");
-        System.out.println(directeur.construirePizzaReine());
+        //construire pizza Piquante
+        System.out.println("........Pizza Piquante Fabriquee......");
+        System.out.println(directeur.construirePizzaPiquante());
 
-        //construire une autre pizza reine
-        System.out.println("........Pizza Reine Fabriquée......");
-        System.out.println(directeur.construirePizzaReine());
+        //construire pizza Reine
+        System.out.println("........Pizza Reine Fabriquee......");
+        System.out.println(directeur.construirePizzareine());
 
-        //construire pizza vegetarienne
-        System.out.println("........Pizza Vegetarienne Fabriquée......");
+        //construire pizza Vegetarienne
+        System.out.println("........Pizza Vegetarienne Fabriquee......");
         System.out.println(directeur.construirePizzaVegetarienne());
         
     }

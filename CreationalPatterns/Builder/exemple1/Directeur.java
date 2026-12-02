@@ -9,7 +9,7 @@ public class Directeur {
           
     }
     //construire Pizza Piquante
-    public Object construirePizzaReine() {
+    public Object construirePizzaPiquante() {
         MonteurPizza pizzaPiquante=new MonteurPizzaPiquante();
 
         return pizzaPiquante.getPizza();

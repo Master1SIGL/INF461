@@ -1,9 +1,24 @@
 package CreationalPatterns.Builder.exemple1;
 
 public class Pizza {
-    public static void main(String[] args) {
-        
-        
+    private String pate = "";
+    private String sauce = "";
+    private String garniture = "";
+
+    public void setPate(String pate) {
+        this.pate = pate;
     }
-    
+
+    public void setSauce(String sauce) {
+        this.sauce = sauce;
+    }
+
+    public void setGarniture(String garniture) {
+        this.garniture = garniture;
+    }
+
+    public void print() {
+        System.out.println(this.toString());
+        System.out.println("Pate = " + this.pate + " \n Sauce = " + this.sauce + " \n Garniture = " + this.garniture);
+    }    
 }
